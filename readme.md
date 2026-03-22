@@ -79,7 +79,7 @@ Exemple d'analyse sur le nombre de requette de fichier .php par IP sur 20 minute
 ---
 ### Détaillé
 
-![](img/hardening_haproxy_2.excalidraw.png)
+![](img/hardening_haproxy.excalidraw.png)
 
 # Authors: jfou & tchv
 # License: MIT
